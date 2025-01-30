@@ -4,10 +4,22 @@
 > 2. it _might not_ work in windows/wsl
 
 Just execute this command in your cmus
-and i'll take care of ~~you~~ i mean the client:
-```
+and it'll take care of ~~you~~ i mean the client:
+``` sh
 set status_display_program=/PATH/TO/display-hook.sh
 ```
 
 # listen.moe
+![playing](https://github.com/user-attachments/assets/303beee3-227e-4fbb-b3a9-954d85e479db)
+> [!NOTE]
+> Because listen.moe do not have a desktop client, we have to play the tracks online with the script \
+> meaning you listen to listen.moe with the client
 
+For running this you need `mpv` and `websockets` packages from pip, install it with:
+``` sh
+pip install websockets mpv
+```
+then run it via:
+``` sh
+python client-listen-moe.py
+```
