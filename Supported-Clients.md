@@ -4,8 +4,7 @@
 > 1. You have to install tmux for it to work
 > 2. it _might not_ work in windows/wsl
 
-Execute this command in your cmus
-and it'll take care of ~~you~~ i mean the client:
+Add the following line to `~/.config/cmus/autosave`:
 ``` sh
 set status_display_program=/PATH/TO/display-hook.sh
 ```
